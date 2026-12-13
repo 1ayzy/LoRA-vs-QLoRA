@@ -1,0 +1,40 @@
+{
+  "method": "lora",
+  "run_type": "full",
+  "base_model": "Xenova/llama2.c-stories15M",
+  "base_revision": "17c2f1eabe1e163acc15ad35e225794e7b907682",
+  "base_sha256": "b05d853da20dfc009d6d2905f1fc6281c7b5f1b83baa21e41e9383c9ea7098df",
+  "dataset": "Salesforce/wikitext",
+  "dataset_config": "wikitext-2-raw-v1",
+  "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "input_sha256": {
+    "config": "4a726733d1b155323a4487d275b8c4244d77493040abff26aa457d5a0ad7ad00",
+    "initial_adapter_config": "d07fc0a531b5ead6c090badd369166af3d406eb54ac6949a8a6171181a5049c0",
+    "initial_adapter_weights": "9a0287f8687f46752556c8ef201f19c29ea2ca64d7ce98289770c09c6643332a",
+    "train_ids": "737f8c056ecd9331f787913b12408841fc7c0091969900717b749cb32096c6ef",
+    "epoch_order": "96e8c622c8849357e4498a95a58254f3d8da00180414879588ea7a2cc656d850"
+  },
+  "adapter_sha256": "1f9115478a8149f5524b75cec781c76d9f5c8a344edb165bb5c724bb808121cc",
+  "device": "cuda",
+  "base_precision": "fp16",
+  "model_compute_precision": "fp16",
+  "trainable_precision": "float32",
+  "double_quantization": false,
+  "optimizer": "Adam",
+  "trainable_parameters": 55296,
+  "steps": 128,
+  "training_seconds": 6.059281809000026,
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.48.3",
+    "peft": "0.14.0",
+    "accelerate": "1.3.0",
+    "numpy": "2.4.6",
+    "safetensors": "0.6.2"
+  },
+  "gpu": "Tesla T4",
+  "cuda_version": "13.0",
+  "pre_training_allocated_mib": 29.61474609375,
+  "peak_vram_mib": 176.03662109375,
+  "peak_reserved_mib": 216.0
+}

@@ -1,0 +1,9 @@
+{
+  "tensor_count": 24,
+  "all_tensors_exactly_equal": true,
+  "csv_files_identical": {
+    "train_loss.csv": true,
+    "epoch_loss.csv": true
+  },
+  "environment": "Linux x86_64, Python 3.12.16, NumPy 2.3.5, OpenBLAS 0.3.30 (3 threads), Autograd 1.8.0"
+}

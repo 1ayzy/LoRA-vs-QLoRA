@@ -1,0 +1,15 @@
+{
+  "device": "CPU",
+  "precision": "float32",
+  "optimizer": "Adam",
+  "base_parameters": 15191712,
+  "trainable_parameters": 55296,
+  "steps": 128,
+  "train_examples": 256,
+  "target_tokens_per_epoch": 16384,
+  "initial_full_train_loss": 9.070558100938797,
+  "final_full_train_loss": 7.179324805736542,
+  "base_sha256_before_and_after": "b05d853da20dfc009d6d2905f1fc6281c7b5f1b83baa21e41e9383c9ea7098df",
+  "adapter_sha256": "32aa6de87be3bea0e3c993020c433818f17e1fdb57ed2696906f7ea39901242a",
+  "reloaded_max_abs_logit_difference": 0.0
+}

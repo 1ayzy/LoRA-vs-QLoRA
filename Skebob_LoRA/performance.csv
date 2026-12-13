@@ -1,0 +1,3 @@
+method,gpu,steps,training_seconds,peak_vram_mib,peak_reserved_mib
+lora,Tesla T4,128,6.059281809000026,176.03662109375,216.0
+qlora,Tesla T4,128,8.183264097000006,166.85009765625,208.0

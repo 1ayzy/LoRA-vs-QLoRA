@@ -1,0 +1,16 @@
+{
+  "base_model_name_or_path": "Xenova/llama2.c-stories15M",
+  "revision": "17c2f1eabe1e163acc15ad35e225794e7b907682",
+  "peft_type": "LORA",
+  "task_type": "CAUSAL_LM",
+  "inference_mode": true,
+  "r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.0,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "bias": "none",
+  "fan_in_fan_out": false
+}

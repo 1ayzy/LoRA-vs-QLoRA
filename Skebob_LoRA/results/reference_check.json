@@ -1,0 +1,17 @@
+{
+  "reference": "karpathy/llama2.c, run.c, float32, original vocabulary; 20 positions \u00d7 32,000 logits",
+  "base": {
+    "positions": 20,
+    "vocabulary": 32000,
+    "max_abs_logits": 4.00543212890625e-05,
+    "mean_abs_logits": 6.379019396263175e-06,
+    "all_top1_match": true
+  },
+  "adapter_merged": {
+    "positions": 20,
+    "vocabulary": 32000,
+    "max_abs_logits": 2.7894973754882812e-05,
+    "mean_abs_logits": 6.4478799686185084e-06,
+    "all_top1_match": true
+  }
+}

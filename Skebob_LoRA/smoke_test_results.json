@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "scope": "offline smoke only: first eight TRAIN examples, both GPU adapters on same FP32 CPU base; not validation and not NF4",
+  "reference_max_abs_diff": 2.5033950805664062e-05,
+  "metrics": {
+    "base": {
+      "examples": 8,
+      "target_tokens": 512,
+      "loss": 9.075250366637192,
+      "perplexity": 8736.372761300847,
+      "top1_accuracy": 0.0703125
+    },
+    "lora": {
+      "examples": 8,
+      "target_tokens": 512,
+      "loss": 7.06480285525322,
+      "perplexity": 1170.0512792535703,
+      "top1_accuracy": 0.14453125
+    },
+    "qlora": {
+      "examples": 8,
+      "target_tokens": 512,
+      "loss": 7.169410715112463,
+      "perplexity": 1299.078849668982,
+      "top1_accuracy": 0.140625
+    }
+  }
+}

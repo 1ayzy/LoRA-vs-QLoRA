@@ -1,0 +1,12 @@
+.idea/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+results/benchmark_smoke_*/
